@@ -1,6 +1,5 @@
-## Hi there 👋
 
-# Hi, I'm Bhavika Radadiya 👋
+# Hi, I'm Bhavika Radadiya 
 
 ### Data Analyst | Python • SQL • Tableau | Forecasting • Business Insights
 
