@@ -31,8 +31,8 @@ Python | SQL | Tableau | Excel | Statistics | Data Visualization | Forecasting |
 
 ## Portfolio Links
 🔗 GitHub Projects: https://github.com/bhavikaradadiya  
-📊 Tableau Public: [https://public.tableau.com/app/profile/bhavikaben.radadiya/vizzes]   
-💼 LinkedIn: [https://www.linkedin.com/in/bhavika-radadiya-3728b5343/]
+📊 Tableau Public: https://public.tableau.com/app/profile/bhavikaben.radadiya/vizzes  
+💼 LinkedIn: https://www.linkedin.com/in/bhavika-radadiya-3728b5343/
 
 ## Currently Exploring
 - Advanced SQL
