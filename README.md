@@ -39,3 +39,4 @@ Python | SQL | Tableau | Excel | Statistics | Data Visualization | Forecasting |
 - Power BI
 - Predictive Analytics
 - Data Storytelling
+- Machine Learning for Analytics
